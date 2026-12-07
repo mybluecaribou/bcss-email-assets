@@ -1,6 +1,6 @@
 # bcss-email-assets
 
-Public images and templates for blueCaribou Software Solutions email signatures.
+Public images and templates for blueCaribou Software Solutions email signatures and out-of-office replies.
 
 Everything here is public so that email recipients can load the images. Only put files here that are meant to be seen by anyone: no client data, credentials or internal documents. Brand masters, strategy and the website plan live in the private `mybluecaribou/mybcss` repo.
 
@@ -10,7 +10,11 @@ Everything here is public so that email recipients can load the images. Only put
 email-signature/
   bcss-logo-240.png        Square logo, 240x240 (displayed at 120x120 for sharp high-DPI rendering)
   chad-jongeneelen.html    Chad's signature (Gmail: Signature 2027)
+out-of-office/
+  chad-jongeneelen.html    Chad's vacation responder (message + full signature)
 ```
+
+Gmail's vacation responder does not add the signature, so out-of-office files include it. Update the return date in brackets after pasting.
 
 Add one HTML file per person in `email-signature/`, named `firstname-lastname.html`, copied from an existing one.
 
