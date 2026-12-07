@@ -1,0 +1,1 @@
+# bcss-email-assets
