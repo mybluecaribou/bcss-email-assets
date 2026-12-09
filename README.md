@@ -8,7 +8,7 @@ Everything here is public so that email recipients can load the images. Only put
 
 ```
 email-signature/
-  bcss-logo-240.png        Square logo, 240x240 (displayed at 120x120 for sharp high-DPI rendering)
+  bcss-logo-240.png        Square logo, 240x240 (displayed at 96x96 for sharp high-DPI rendering)
   chad-jongeneelen.html    Chad's signature (Gmail: Signature 2027)
 out-of-office/
   chad-jongeneelen.html    Chad's vacation responder (message + full signature)
@@ -41,3 +41,7 @@ Do not rename, move or delete an image once a signature uses it. Emails already 
 3. In Gmail, go to Settings > See all settings > General > Signature, create or select the signature, paste into the editor (Ctrl+V) and click Save Changes.
 
 Do not paste the HTML code itself; Gmail's editor only takes the formatted version.
+
+## Mobile
+
+Signatures are built to fit a 320px phone screen: lines wrap instead of forcing the width, the address is on two lines, and the button and social links sit on their own rows. Use normal spaces between links (not `&nbsp;`), or the row cannot wrap on phones.
