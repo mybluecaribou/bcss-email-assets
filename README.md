@@ -8,7 +8,8 @@ Everything here is public so that email recipients can load the images. Only put
 
 ```
 email-signature/
-  bcss-logo-240.png        Square logo, 240x240 (displayed at 96x96 for sharp high-DPI rendering)
+  bcss-logo-horizontal-440.png  Official horizontal logo, 440x156 (displayed at 220x78). Current.
+  bcss-logo-240.png        Square logo, 240x240. Retired; kept so earlier sent emails still load it.
   chad-jongeneelen.html    Chad's signature (Gmail: Signature 2027)
 out-of-office/
   chad-jongeneelen.html    Chad's vacation responder (message + full signature)
@@ -42,6 +43,6 @@ Do not rename, move or delete an image once a signature uses it. Emails already 
 
 Do not paste the HTML code itself; Gmail's editor only takes the formatted version.
 
-## Mobile
+## Layout and mobile
 
-Signatures are built to fit a 320px phone screen: lines wrap instead of forcing the width, the address is on two lines, and the button and social links sit on their own rows. Use normal spaces between links (not `&nbsp;`), or the row cannot wrap on phones.
+Signatures use a stacked layout (name and title, cyan rule, horizontal logo, then contact details), matching blueCaribou Chartered Accountants' signature style. Every line break is fixed and the widest line fits a 320px phone screen, so the signature looks identical on desktop and mobile. Keep lines short when editing: the longest line is the address.
