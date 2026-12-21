@@ -17,6 +17,10 @@ campaigns/
   holiday/
     holiday-header-1200.png  Year-neutral client holiday email header (1200x600, displayed at 600x300)
     holiday-footer-1200.png  Matching footer banner (1200x500, displayed at 600x250)
+    social/
+      holiday-social-portrait-1080x1350.png   Instagram and Facebook feed (4:5)
+      holiday-social-square-1200x1200.png     LinkedIn (1:1)
+      holiday-social-landscape-1600x900.png   X (16:9)
 ```
 
 Campaign images follow the same rule as signature images: never rename or delete one that a sent campaign uses. They are year-neutral so the same files are reused every year.
