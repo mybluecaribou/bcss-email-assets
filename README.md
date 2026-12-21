@@ -13,7 +13,13 @@ email-signature/
   chad-jongeneelen.html    Chad's signature (Gmail: Signature 2027)
 out-of-office/
   chad-jongeneelen.html    Chad's vacation responder (message + full signature)
+campaigns/
+  holiday/
+    holiday-header-1200.png  Year-neutral client holiday email header (1200x600, displayed at 600x300)
+    holiday-footer-1200.png  Matching footer banner (1200x500, displayed at 600x250)
 ```
+
+Campaign images follow the same rule as signature images: never rename or delete one that a sent campaign uses. They are year-neutral so the same files are reused every year.
 
 Gmail's vacation responder does not add the signature, so out-of-office files include it. Update the return date in brackets after pasting.
 
