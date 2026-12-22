@@ -12,7 +12,7 @@ email-signature/
   bcss-logo-240.png        Square logo, 240x240. Retired; kept so earlier sent emails still load it.
   chad-jongeneelen.html    Chad's signature (Gmail: Signature 2027)
 out-of-office/
-  chad-jongeneelen.html    Chad's vacation responder (message + full signature)
+  chad-jongeneelen.html    Chad's vacation responder (message only)
 campaigns/
   holiday/
     holiday-header-1200.png  Year-neutral client holiday email header (1200x600, displayed at 600x300)
@@ -25,7 +25,7 @@ campaigns/
 
 Campaign images follow the same rule as signature images: never rename or delete one that a sent campaign uses. They are year-neutral so the same files are reused every year.
 
-Gmail's vacation responder does not add the signature, so out-of-office files include it. Update the return date in brackets after pasting.
+Gmail adds the person's default signature to vacation replies automatically, so out-of-office files contain the message only (adding a signature makes it appear twice). After pasting, replace the bracketed return date and remove the brackets.
 
 Add one HTML file per person in `email-signature/`, named `firstname-lastname.html`, copied from an existing one.
 
